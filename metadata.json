@@ -1,0 +1,6 @@
+{
+  "name": "SHINV",
+  "description": "An inventory tracking application with inward/outward stock logging, Excel file sync, real-time dashboard analytics, and secure login/logout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
